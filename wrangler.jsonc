@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "metro-rush",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-02-04",
+  "observability": {
+    "enabled": true
+  },
+
+  // Serves the game (public/) and lets src/index.ts handle /api/*
+  "assets": {
+    "directory": "./public"
+  },
+
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "60a408ffca704b08982d62f23cac6b43"
+    }
+  ]
+}
